@@ -1,11 +1,11 @@
 # Deep Neural Network Compression & Computer Vision
 
-Winter project work for **Electrical Engineers' Society, IIT Kanpur** (Winter Projects 25-26), covering computer vision fundamentals from scratch and a team-implemented deep neural network compression pipeline.
+Winter project work for **Electrical Engineering Association, IIT Kanpur** (Winter Projects 25-26), covering computer vision fundamentals from scratch and a team-implemented deep neural network compression pipeline.
 
 ## Structure
 
 - **`assignments/`** — six individual assignments building up core CV/ML concepts from scratch (NumPy-only implementations, verified against library functions): color spaces & frequency-domain filtering, histograms & custom image filters, convolution & edge detection, corner/edge/flat region analysis, linear/logistic regression & k-means, and an MLP built from scratch in PyTorch.
-- **`group-project/`** — **team project (5 members, Group 1)**: an end-to-end implementation of the "Deep Compression" pipeline (Han et al., 2016) — pruning, k-means quantization, and Huffman coding applied to a ResNet18-feature MLP classifier. See `group-project/README.md` for pipeline details.
+- **`group-project/`** — **team project**: an end-to-end implementation of the "Deep Compression" pipeline (Han et al., 2016) — pruning, k-means quantization, and Huffman coding applied to a ResNet18-feature MLP classifier. See `group-project/README.md` for pipeline details.
 
 ## Assignments
 
